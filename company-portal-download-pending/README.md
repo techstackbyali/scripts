@@ -1,5 +1,7 @@
 # Company Portal app stuck on Download pending
 
+> 📖 **Full step-by-step guide with screenshots:** [Company Portal app stuck on Download Pending](https://techstackbyali.com/intune-company-portal-download-pending/) on Tech Stack by Ali.
+
 A PowerShell triage and optional retry helper for software that remains at **Download pending** inside Windows Company Portal. It does not troubleshoot installation of the Company Portal app itself.
 
 ## Download and run
